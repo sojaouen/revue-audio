@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Revue audio</title><link>https://sojaouen.github.io/revue-audio/</link><language>fr</language><description>Résumés audio d'actualité, lus par une voix de synthèse.</description>
+<atom:link href="https://sojaouen.github.io/revue-audio/feed.xml" rel="self" type="application/rss+xml"/>
+<itunes:author>Revue audio</itunes:author><itunes:image href="https://sojaouen.github.io/revue-audio/cover.jpg"/><itunes:category text="News"/><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
+<item><title>Revue du 2 novembre 2026 (essai)</title><description>Israël, Espagne, Canada, Afghanistan, Chine, Matthieu Pigasse, téléphones pliables, expositions de mode.</description><pubDate>Tue, 22 Dec 2026 10:49:12 -0000</pubDate><guid isPermaLink="false">2026-11-02</guid><enclosure url="https://sojaouen.github.io/revue-audio/episodes/2026-11-02.mp3" length="6317182" type="audio/mpeg"/><itunes:duration>526</itunes:duration></item>
+</channel></rss>
